@@ -1,0 +1,224 @@
+/* app/styles/antd-overrides.css */
+
+/* ======================
+   ANT DESIGN TABLE STYLES
+   ====================== */
+
+/* Table Header */
+.ant-table-thead > tr > th {
+  background-color: #F9FAFB !important;
+  border-bottom: 1px solid #E5E7EB !important;
+  color: #374151 !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  padding: 12px 16px !important;
+}
+
+/* Table Body */
+.ant-table-tbody > tr > td {
+  border-bottom: 1px solid #F3F4F6 !important;
+  padding: 12px 16px !important;
+  font-size: 14px !important;
+} 
+
+/* Table Row Hover */
+.ant-table-tbody > tr:hover > td {
+  background-color: #F9FAFB !important;
+}
+
+/* Table Wrapper */
+.ant-table-wrapper {
+  border-radius: 8px !important;
+  overflow: hidden !important;
+}
+
+.ant-table {
+  border-radius: 8px !important;
+}
+
+/* ======================
+   PAGINATION STYLES
+   ====================== */
+
+.ant-pagination {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  margin-top: 16px !important;
+  margin-bottom: 10px !important;
+}
+
+
+.ant-pagination-total-text {
+  color: #6B7280 !important;
+  font-size: 14px !important;
+  margin-right: auto !important;
+  order: 1 !important;
+}
+
+/* Page Size Selector - Middle */
+.ant-pagination-options {
+  order: 2 !important;
+  margin-right: 16px !important;
+}
+
+/* Navigation Controls - Right Side */
+.ant-pagination-prev,
+.ant-pagination-item,
+.ant-pagination-next,
+.ant-pagination-jump-prev,
+.ant-pagination-jump-next {
+  order: 3 !important;
+}
+
+/* Active Page */
+.ant-pagination-item-active {
+  background-color: #DC2626 !important;
+  border-color: #DC2626 !important;
+}
+
+.ant-pagination-item-active a {
+  color: white !important;
+}
+
+/* Pagination Items */
+.ant-pagination-item {
+  border-radius: 4px !important;
+}
+
+.ant-pagination-prev,
+.ant-pagination-next {
+  border-radius: 4px !important;
+}
+
+/* Page Size Selector Styling */
+.ant-pagination-options-size-changer {
+  margin-right: 8px !important;
+}
+
+.ant-pagination-options-size-changer .ant-select-selector {
+  border-radius: 4px !important;
+  border-color: #D1D5DB !important;
+}
+
+/* Responsive Pagination */
+@media (max-width: 768px) {
+  .ant-pagination {
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+  
+  .ant-pagination-total-text {
+    order: 1 !important;
+    margin-right: 0 !important;
+  }
+  
+  .ant-pagination-options {
+    order: 2 !important;
+    margin-right: 0 !important;
+  }
+  
+  .ant-pagination-prev,
+  .ant-pagination-item,
+  .ant-pagination-next,
+  .ant-pagination-jump-prev,
+  .ant-pagination-jump-next {
+    order: 3 !important;
+  }
+}
+
+/* ======================
+   INPUT & SELECT STYLES
+   ====================== */
+
+/* Input Fields */
+.ant-input {
+  border-color: #D1D5DB !important;
+  border-radius: 6px !important;
+}
+
+.ant-input:focus, 
+.ant-input-focused {
+  border-color: #F97316 !important;
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.1) !important;
+}
+
+/* Select Dropdown */
+.ant-select-selector {
+  border-radius: 6px !important;
+  border-color: #D1D5DB !important;
+}
+
+.ant-select-focused .ant-select-selector {
+  border-color: #F97316 !important;
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.1) !important;
+}
+
+/* Select Dropdown Menu */
+.ant-select-dropdown {
+  border-radius: 8px !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* ======================
+   BUTTON STYLES
+   ====================== */
+
+/* Primary Button */
+.ant-btn-primary {
+  border-radius: 6px !important;
+  font-weight: 500 !important;
+}
+
+.ant-btn-primary:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Text Button */
+.ant-btn-text:hover {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+/* ======================
+   LOADING STYLES
+   ====================== */
+
+.ant-spin-dot-item {
+  background-color: #F97316 !important;
+}
+
+/* ======================
+   RESPONSIVE ADJUSTMENTS
+   ====================== */
+
+@media (max-width: 768px) {
+  .ant-table-thead > tr > th,
+  .ant-table-tbody > tr > td {
+    padding: 8px 12px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* ======================
+   DARK MODE SUPPORT (Optional)
+   ====================== */
+
+@media (prefers-color-scheme: dark) {
+  .dark .ant-table-thead > tr > th {
+    background-color: #1F2937 !important;
+    color: #F3F4F6 !important;
+    border-bottom-color: #374151 !important;
+  }
+  
+  .dark .ant-table-tbody > tr > td {
+    background-color: #111827 !important;
+    color: #E5E7EB !important;
+    border-bottom-color: #374151 !important;
+  }
+  
+  .dark .ant-table-tbody > tr:hover > td {
+    background-color: #1F2937 !important;
+  }
+}
